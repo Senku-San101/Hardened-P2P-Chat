@@ -1,0 +1,17 @@
+<svg width="800" height="180" viewBox="0 0 800 180" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0D1117"/>
+      <stop offset="100%" stop-color="#161B22"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00E5A3"/>
+      <stop offset="100%" stop-color="#00B4D8"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="180" rx="12" fill="url(#bg)" stroke="#30363D" stroke-width="1.5"/>
+  <rect x="0" y="0" width="800" height="4" rx="2" fill="url(#accent)"/>
+  <text x="400" y="72" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="36" font-weight="700" fill="url(#accent)">Hardened P2P Chat</text>
+  <text x="400" y="108" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="16" fill="#C9D1D9">Zero-Trust Encrypted Peer-to-Peer Chat over Tor</text>
+  <text x="400" y="144" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" fill="#8B949E">Python • Tor Snowflake • X3DH + Double Ratchet</text>
+</svg>
