@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./banner.svg" alt="Hardened P2P Chat" width="100%" />
+<img src="./banner.jpg" alt="Hardened P2P Chat" width="100%" />
 
 <p>
   <img src="https://img.shields.io/badge/Python-3.9+-3776AB?style=for-the-badge&logo=python&logoColor=white" />
